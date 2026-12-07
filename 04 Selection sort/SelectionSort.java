@@ -1,6 +1,8 @@
 
 /*
-Selection Sort:  Selection sort in Java repeatedly finds the minimum element in the unsorted portion of an array and swaps it with the element at the current index; its time complexity is O(n²) and space complexity is O(1).
+Selection Sort:  esme kya hota hai ki jo bhi array list hai tere paas usme se sabse chhota find karega or usko 0'th index se swap kar dega then again loop chalayega fir 2nd chhota element find karega or usko 1st index se swap kar dega ...
+
+its time complexity is O(n²) and space complexity is O(1).
 
 */
 
