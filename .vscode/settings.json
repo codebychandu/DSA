@@ -1,7 +1,8 @@
 {
     "code-runner.executorMap": {
         "java": "cd $dir && javac -d $dir/bin $fileName && java -cp $dir/bin $fileNameWithoutExt"
-    }
+    },
+    "java.debug.settings.onBuildFailureProceed": true
     // "code-runner.executorMap": {
     //     "java.project.outputPath": "bin"
     // }
